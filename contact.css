@@ -1,0 +1,50 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    margin: 20px auto;
+}
+[href]{
+    font-weight:bold;
+    text-decoration: none;
+    margin-right:20px;
+}
+[href^="https"]{
+    color:#2E8B57;
+}
+[href$=".pdf"]{
+    color:red;
+}
+[type="text"],[type="email"]{
+    width: 100%;
+    padding:8px;
+    border:1px solid #999;
+}
+[type="email"]{
+    border-color: green;
+}
+[placeholder="Votre nom"]{
+    background-color:#FFF7CC;
+}
+input:focus{
+    border:2px solid #318CE7;
+    outline: none;
+}
+a:visited{
+    text-decoration: underline;
+}
+input:checked + label{
+    color:green;
+    font-weight: bold;
+}
+input:disabled , button:disabled{
+    background-color: #EEE;
+    color:#999;
+    cursor: not-allowed;
+}
+button:enabled{
+    background-color: 318CE7;
+    color:white;
+}
+button:enabled:hover{
+    background-color:#1F5FA8;
+}
