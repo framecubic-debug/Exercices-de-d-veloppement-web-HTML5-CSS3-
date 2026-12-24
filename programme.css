@@ -1,0 +1,50 @@
+html{
+    display:flex;
+    justify-content: center;
+}
+body{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    width:520px;
+}
+h1::before{
+    content:"➜";
+    color:#318CE7;
+}
+h1::after{
+    content:"✔";
+    color:green;
+}
+.intro::first-letter{
+    font-size:200%;
+    color:#FD7E14;
+}
+.intro::first-line{
+    font-weight:bold;
+}
+::selection{
+    background-color: #FFE69C;
+    color:#212529;
+}
+ul{
+    list-style:none;
+    padding:0px;
+}
+ul > li{
+    padding:8px 12px;
+    border-bottom:1px solid #ddd;
+}
+li:nth-child(odd){
+    background-color: #F4F8FD;
+}
+li:first-child{
+    color:blue;
+}
+li:last-child{
+    color:red;
+}
+li:nth-child(3n){
+    font-style:italic;
+}
+li:not(.special){
+    border-left:4px solid #4CAF50;
+}
